@@ -2,7 +2,7 @@
 
 ## Descripción
 
-Proyecto práctico de automatización de pruebas de API REST desarrollado durante mi formación en QA Engineering en TripleTen.
+Automatización de 10 pruebas de API REST para validar la creación de usuarios con Python, Pytest y Requests.
 
 ## Objetivo
 
